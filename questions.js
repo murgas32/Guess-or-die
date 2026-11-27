@@ -22,7 +22,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 3,
+    "difficulty": 1,
     "question_en": "How many points is a free throw worth in basketball?",
     "question_es": "¿Cuántos puntos vale un tiro libre en baloncesto?",
     "options": [
@@ -43,7 +43,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 2,
+    "difficulty": 1,
     "question_en": "Which country won the FIFA Men's World Cup in 2022?",
     "question_es": "¿Qué país ganó el Mundial de Fútbol Masculino en 2022?",
     "options": [
@@ -148,7 +148,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 2,
+    "difficulty": 1,
     "question_en": "What shirt number does Lionel Messi wear for the Argentina national team?",
     "question_es": "¿Qué número de camiseta usa Lionel Messi en la selección de Argentina?",
     "options": [
@@ -169,7 +169,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 2,
+    "difficulty": 1,
     "question_en": "What shirt number is famous for Cristiano Ronaldo (CR7)?",
     "question_es": "¿Qué número de camiseta es famoso para Cristiano Ronaldo (CR7)?",
     "options": [
@@ -484,7 +484,7 @@ const QUESTIONS = [
   },
   {
     "category": "History",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "In which country did the Industrial Revolution begin?",
     "question_es": "¿En qué país comenzó la Revolución Industrial?",
     "options": [
@@ -547,7 +547,7 @@ const QUESTIONS = [
   },
   {
     "category": "Mathematics",
-    "difficulty": 2,
+    "difficulty": 1,
     "question_en": "What is 7 × 8?",
     "question_es": "¿Cuánto es 7 × 8?",
     "options": [
@@ -589,7 +589,7 @@ const QUESTIONS = [
   },
   {
     "category": "Mathematics",
-    "difficulty": 2,
+    "difficulty": 1,
     "question_en": "What is the square root of 81?",
     "question_es": "¿Cuál es la raíz cuadrada de 81?",
     "options": [
@@ -673,7 +673,7 @@ const QUESTIONS = [
   },
   {
     "category": "Mathematics",
-    "difficulty": 1,
+    "difficulty": 2,
     "question_en": "What prime number comes after 5?",
     "question_es": "¿Qué número primo sigue después del 5?",
     "options": [
@@ -694,7 +694,7 @@ const QUESTIONS = [
   },
   {
     "category": "Mathematics",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "What is 12 × 12?",
     "question_es": "¿Cuánto es 12 × 12?",
     "options": [
@@ -715,7 +715,7 @@ const QUESTIONS = [
   },
   {
     "category": "Mathematics",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "What is 3³ (3 to the power of 3)?",
     "question_es": "¿Cuánto es 3³ (3 elevado a la 3)?",
     "options": [
@@ -904,7 +904,7 @@ const QUESTIONS = [
   },
   {
     "category": "Geography",
-    "difficulty": 2,
+    "difficulty": 3,
     "question_en": "Which continent has the most countries?",
     "question_es": "¿Qué continente tiene más países?",
     "options": [
@@ -946,7 +946,7 @@ const QUESTIONS = [
   },
   {
     "category": "Geography",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "What is the capital city of Australia?",
     "question_es": "¿Cuál es la capital de Australia?",
     "options": [
@@ -1093,7 +1093,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "Which Grand Slam tennis tournament is played on clay courts?",
     "question_es": "¿Qué torneo de tenis de Grand Slam se juega en canchas de arcilla?",
     "options": [
@@ -1156,7 +1156,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "How many minutes is a standard round in professional men's boxing?",
     "question_es": "¿Cuántos minutos dura un asalto estándar en el boxeo profesional masculino?",
     "options": [
@@ -1177,7 +1177,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "What is the official distance of an Olympic marathon race?",
     "question_es": "¿Cuál es la distancia oficial de una carrera de maratón olímpica?",
     "options": [
@@ -1282,7 +1282,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "What flag is waved in Formula 1 to indicate the winner has crossed the finish line?",
     "question_es": "¿Qué bandera se ondea en la Fórmula 1 para indicar el final de la carrera?",
     "options": [
@@ -1324,7 +1324,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 3,
+    "difficulty": 1,
     "question_en": "In chess, which piece can only move diagonally across the board?",
     "question_es": "En el ajedrez, ¿qué pieza solo puede moverse en diagonal?",
     "options": [
@@ -1345,7 +1345,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 2,
+    "difficulty": 1,
     "question_en": "What is another commonly used name for table tennis?",
     "question_es": "¿Qué otro nombre recibe comúnmente el tenis de mesa?",
     "options": [
@@ -1366,7 +1366,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "In golf, what is the term for scoring one stroke under par on a hole?",
     "question_es": "En golf, ¿cómo se llama completar un hoyo en un golpe menos que el par?",
     "options": [
@@ -1387,7 +1387,7 @@ const QUESTIONS = [
   },
   {
     "category": "Sports",
-    "difficulty": 2,
+    "difficulty": 1,
     "question_en": "Which European city hosted the 2024 Summer Olympic Games?",
     "question_es": "¿Qué ciudad europea fue sede de los Juegos Olímpicos de Verano 2024?",
     "options": [
@@ -1492,7 +1492,7 @@ const QUESTIONS = [
   },
   {
     "category": "History",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "In which ancient Greek city-state was democracy first established?",
     "question_es": "¿En qué antigua ciudad-estado griega se estableció por primera vez la democracia?",
     "options": [
@@ -1555,7 +1555,7 @@ const QUESTIONS = [
   },
   {
     "category": "History",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "Which devastating pandemic wiped out a large portion of Europe's population in the 14th century?",
     "question_es": "¿Qué devastadora pandemia acabó con gran parte de la población europea en el siglo XIV?",
     "options": [
@@ -1660,7 +1660,7 @@ const QUESTIONS = [
   },
   {
     "category": "History",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "Who pioneered the non-violent resistance philosophy that led India to independence from British rule?",
     "question_es": "¿Quién lideró el movimiento pacífico que llevó a la independencia de la India del dominio británico?",
     "options": [
@@ -1765,7 +1765,7 @@ const QUESTIONS = [
   },
   {
     "category": "Mathematics",
-    "difficulty": 2,
+    "difficulty": 1,
     "question_en": "What is a geometric polygon with 8 sides called?",
     "question_es": "¿Cómo se llama un polígono de 8 lados?",
     "options": [
@@ -1828,7 +1828,7 @@ const QUESTIONS = [
   },
   {
     "category": "Mathematics",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "Which real number is neither positive nor negative?",
     "question_es": "¿Qué número real no es ni positivo ni negativo?",
     "options": [
@@ -1891,7 +1891,7 @@ const QUESTIONS = [
   },
   {
     "category": "Mathematics",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "What is 2 to the power of 5 (2⁵)?",
     "question_es": "¿Cuánto es 2 elevado a la 5 (2⁵)?",
     "options": [
@@ -2017,7 +2017,7 @@ const QUESTIONS = [
   },
   {
     "category": "Mathematics",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "In a right-angled triangle, what is the side opposite the right angle called?",
     "question_es": "En un triángulo rectángulo, ¿cómo se llama el lado opuesto al ángulo recto?",
     "options": [
@@ -2059,7 +2059,7 @@ const QUESTIONS = [
   },
   {
     "category": "Mathematics",
-    "difficulty": 3,
+    "difficulty": 1,
     "question_en": "What is 11 × 11?",
     "question_es": "¿Cuánto es 11 × 11?",
     "options": [
@@ -2080,7 +2080,7 @@ const QUESTIONS = [
   },
   {
     "category": "Geography",
-    "difficulty": 3,
+    "difficulty": 2,
     "question_en": "Which is the longest continental mountain range in the world, running along South America?",
     "question_es": "¿Cuál es la cordillera continental más larga del mundo, que recorre América del Sur?",
     "options": [
@@ -2185,7 +2185,7 @@ const QUESTIONS = [
   },
   {
     "category": "Geography",
-    "difficulty": 2,
+    "difficulty": 1,
     "question_en": "Which ocean separates the American continent from Europe and Africa?",
     "question_es": "¿Qué océano separa el continente americano de Europa y África?",
     "options": [
@@ -2392,5 +2392,740 @@ const QUESTIONS = [
     "answer": "B) The Great Barrier Reef",
     "answer_es": "B) La Gran Barrera de Coral",
     "correct_letter": "B"
+  },
+  {
+    "category": "Sports",
+    "difficulty": 3,
+    "question_en": "Which striker scored a record 13 goals in a single FIFA World Cup, at the 1958 tournament?",
+    "question_es": "¿Qué delantero anotó un récord de 13 goles en una sola Copa del Mundo, la de 1958?",
+    "options": [
+      "A) Pelé",
+      "B) Gerd Müller",
+      "C) Just Fontaine",
+      "D) Eusébio"
+    ],
+    "options_es": [
+      "A) Pelé",
+      "B) Gerd Müller",
+      "C) Just Fontaine",
+      "D) Eusébio"
+    ],
+    "answer": "C) Just Fontaine",
+    "answer_es": "C) Just Fontaine",
+    "correct_letter": "C"
+  },
+  {
+    "category": "Sports",
+    "difficulty": 3,
+    "question_en": "Which country won the first Rugby World Cup in 1987?",
+    "question_es": "¿Qué país ganó la primera Copa del Mundo de Rugby, en 1987?",
+    "options": [
+      "A) New Zealand",
+      "B) Australia",
+      "C) South Africa",
+      "D) England"
+    ],
+    "options_es": [
+      "A) Nueva Zelanda",
+      "B) Australia",
+      "C) Sudáfrica",
+      "D) Inglaterra"
+    ],
+    "answer": "A) New Zealand",
+    "answer_es": "A) Nueva Zelanda",
+    "correct_letter": "A"
+  },
+  {
+    "category": "Sports",
+    "difficulty": 3,
+    "question_en": "How many Grand Slam men's singles titles did Rafael Nadal win in his career?",
+    "question_es": "¿Cuántos títulos individuales de Grand Slam ganó Rafael Nadal en su carrera?",
+    "options": [
+      "A) 18",
+      "B) 20",
+      "C) 22",
+      "D) 24"
+    ],
+    "options_es": [
+      "A) 18",
+      "B) 20",
+      "C) 22",
+      "D) 24"
+    ],
+    "answer": "C) 22",
+    "answer_es": "C) 22",
+    "correct_letter": "C"
+  },
+  {
+    "category": "Sports",
+    "difficulty": 3,
+    "question_en": "Which Spanish cyclist won five consecutive Tour de France titles from 1991 to 1995?",
+    "question_es": "¿Qué ciclista español ganó cinco Tours de Francia consecutivos entre 1991 y 1995?",
+    "options": [
+      "A) Alberto Contador",
+      "B) Pedro Delgado",
+      "C) Óscar Freire",
+      "D) Miguel Induráin"
+    ],
+    "options_es": [
+      "A) Alberto Contador",
+      "B) Pedro Delgado",
+      "C) Óscar Freire",
+      "D) Miguel Induráin"
+    ],
+    "answer": "D) Miguel Induráin",
+    "answer_es": "D) Miguel Induráin",
+    "correct_letter": "D"
+  },
+  {
+    "category": "Sports",
+    "difficulty": 3,
+    "question_en": "What is the official inner diameter of a basketball hoop (rim)?",
+    "question_es": "¿Cuál es el diámetro interior oficial del aro de baloncesto?",
+    "options": [
+      "A) 35 cm (14 in)",
+      "B) 40 cm (16 in)",
+      "C) 45 cm (18 in)",
+      "D) 55 cm (22 in)"
+    ],
+    "options_es": [
+      "A) 35 cm (14 pulgadas)",
+      "B) 40 cm (16 pulgadas)",
+      "C) 45 cm (18 pulgadas)",
+      "D) 55 cm (22 pulgadas)"
+    ],
+    "answer": "C) 45 cm (18 in)",
+    "answer_es": "C) 45 cm (18 pulgadas)",
+    "correct_letter": "C"
+  },
+  {
+    "category": "Sports",
+    "difficulty": 3,
+    "question_en": "In which year did Colombia win its only Copa América title?",
+    "question_es": "¿En qué año ganó Colombia su única Copa América?",
+    "options": [
+      "A) 1975",
+      "B) 2001",
+      "C) 1993",
+      "D) 2016"
+    ],
+    "options_es": [
+      "A) 1975",
+      "B) 2001",
+      "C) 1993",
+      "D) 2016"
+    ],
+    "answer": "B) 2001",
+    "answer_es": "B) 2001",
+    "correct_letter": "B"
+  },
+  {
+    "category": "Sports",
+    "difficulty": 3,
+    "question_en": "Which basketball player scored 100 points in a single NBA game in 1962?",
+    "question_es": "¿Qué jugador de baloncesto anotó 100 puntos en un solo partido de la NBA en 1962?",
+    "options": [
+      "A) Wilt Chamberlain",
+      "B) Bill Russell",
+      "C) Oscar Robertson",
+      "D) Elgin Baylor"
+    ],
+    "options_es": [
+      "A) Wilt Chamberlain",
+      "B) Bill Russell",
+      "C) Oscar Robertson",
+      "D) Elgin Baylor"
+    ],
+    "answer": "A) Wilt Chamberlain",
+    "answer_es": "A) Wilt Chamberlain",
+    "correct_letter": "A"
+  },
+  {
+    "category": "Sports",
+    "difficulty": 3,
+    "question_en": "Which two Formula 1 drivers share the record of seven World Drivers' Championships?",
+    "question_es": "¿Qué dos pilotos de Fórmula 1 comparten el récord de siete campeonatos mundiales de pilotos?",
+    "options": [
+      "A) Ayrton Senna and Alain Prost",
+      "B) Juan Manuel Fangio and Sebastian Vettel",
+      "C) Michael Schumacher and Lewis Hamilton",
+      "D) Niki Lauda and Jackie Stewart"
+    ],
+    "options_es": [
+      "A) Ayrton Senna y Alain Prost",
+      "B) Juan Manuel Fangio y Sebastian Vettel",
+      "C) Michael Schumacher y Lewis Hamilton",
+      "D) Niki Lauda y Jackie Stewart"
+    ],
+    "answer": "C) Michael Schumacher and Lewis Hamilton",
+    "answer_es": "C) Michael Schumacher y Lewis Hamilton",
+    "correct_letter": "C"
+  },
+  {
+    "category": "History",
+    "difficulty": 3,
+    "question_en": "Which treaty formally ended World War I with Germany in 1919?",
+    "question_es": "¿Qué tratado puso fin formalmente a la Primera Guerra Mundial con Alemania en 1919?",
+    "options": [
+      "A) Peace of Westphalia",
+      "B) Treaty of Versailles",
+      "C) Treaty of Tordesillas",
+      "D) Treaty of Utrecht"
+    ],
+    "options_es": [
+      "A) Paz de Westfalia",
+      "B) Tratado de Versalles",
+      "C) Tratado de Tordesillas",
+      "D) Tratado de Utrecht"
+    ],
+    "answer": "B) Treaty of Versailles",
+    "answer_es": "B) Tratado de Versalles",
+    "correct_letter": "B"
+  },
+  {
+    "category": "History",
+    "difficulty": 3,
+    "question_en": "Which Roman emperor, together with Licinius, issued the Edict of Milan in 313 AD, granting religious tolerance to Christians?",
+    "question_es": "¿Qué emperador romano, junto con Licinio, promulgó el Edicto de Milán en el año 313 d. C., que otorgó tolerancia religiosa a los cristianos?",
+    "options": [
+      "A) Nero",
+      "B) Diocletian",
+      "C) Trajan",
+      "D) Constantine"
+    ],
+    "options_es": [
+      "A) Nerón",
+      "B) Diocleciano",
+      "C) Trajano",
+      "D) Constantino"
+    ],
+    "answer": "D) Constantine",
+    "answer_es": "D) Constantino",
+    "correct_letter": "D"
+  },
+  {
+    "category": "History",
+    "difficulty": 3,
+    "question_en": "Which Inca emperor was captured by Francisco Pizarro at Cajamarca in 1532?",
+    "question_es": "¿Qué emperador inca fue capturado por Francisco Pizarro en Cajamarca en 1532?",
+    "options": [
+      "A) Pachacuti",
+      "B) Huayna Capac",
+      "C) Atahualpa",
+      "D) Túpac Amaru"
+    ],
+    "options_es": [
+      "A) Pachacútec",
+      "B) Huayna Cápac",
+      "C) Atahualpa",
+      "D) Túpac Amaru"
+    ],
+    "answer": "C) Atahualpa",
+    "answer_es": "C) Atahualpa",
+    "correct_letter": "C"
+  },
+  {
+    "category": "History",
+    "difficulty": 3,
+    "question_en": "Which battle, fought on 7 August 1819, sealed the independence of New Granada (present-day Colombia) from Spain?",
+    "question_es": "¿Qué batalla, librada el 7 de agosto de 1819, selló la independencia de la Nueva Granada (hoy Colombia) frente a España?",
+    "options": [
+      "A) Battle of Boyacá",
+      "B) Battle of Carabobo",
+      "C) Battle of Ayacucho",
+      "D) Battle of Pichincha"
+    ],
+    "options_es": [
+      "A) Batalla de Boyacá",
+      "B) Batalla de Carabobo",
+      "C) Batalla de Ayacucho",
+      "D) Batalla de Pichincha"
+    ],
+    "answer": "A) Battle of Boyacá",
+    "answer_es": "A) Batalla de Boyacá",
+    "correct_letter": "A"
+  },
+  {
+    "category": "History",
+    "difficulty": 3,
+    "question_en": "Who was the first emperor of a unified China, famous for the Terracotta Army buried near his tomb?",
+    "question_es": "¿Quién fue el primer emperador de una China unificada, famoso por el Ejército de Terracota enterrado junto a su tumba?",
+    "options": [
+      "A) Kublai Khan",
+      "B) Qin Shi Huang",
+      "C) Sun Yat-sen",
+      "D) Emperor Wu of Han"
+    ],
+    "options_es": [
+      "A) Kublai Kan",
+      "B) Qin Shi Huang",
+      "C) Sun Yat-sen",
+      "D) Emperador Wu de Han"
+    ],
+    "answer": "B) Qin Shi Huang",
+    "answer_es": "B) Qin Shi Huang",
+    "correct_letter": "B"
+  },
+  {
+    "category": "History",
+    "difficulty": 3,
+    "question_en": "Which of the Seven Wonders of the Ancient World stood in the harbor of Alexandria, Egypt?",
+    "question_es": "¿Cuál de las Siete Maravillas del Mundo Antiguo se alzaba en el puerto de Alejandría, Egipto?",
+    "options": [
+      "A) Colossus of Rhodes",
+      "B) Hanging Gardens of Babylon",
+      "C) Temple of Artemis",
+      "D) The Lighthouse (Pharos)"
+    ],
+    "options_es": [
+      "A) Coloso de Rodas",
+      "B) Jardines Colgantes de Babilonia",
+      "C) Templo de Artemisa",
+      "D) El Faro (Pharos)"
+    ],
+    "answer": "D) The Lighthouse (Pharos)",
+    "answer_es": "D) El Faro (Pharos)",
+    "correct_letter": "D"
+  },
+  {
+    "category": "History",
+    "difficulty": 3,
+    "question_en": "Which sultan, known as 'the Magnificent', led the Ottoman Empire at the peak of its power in the 16th century?",
+    "question_es": "¿Qué sultán, conocido como 'el Magnífico', dirigió el Imperio otomano en el apogeo de su poder en el siglo XVI?",
+    "options": [
+      "A) Mehmed II",
+      "B) Selim III",
+      "C) Suleiman I",
+      "D) Osman I"
+    ],
+    "options_es": [
+      "A) Mehmed II",
+      "B) Selim III",
+      "C) Solimán I",
+      "D) Osmán I"
+    ],
+    "answer": "C) Suleiman I",
+    "answer_es": "C) Solimán I",
+    "correct_letter": "C"
+  },
+  {
+    "category": "History",
+    "difficulty": 3,
+    "question_en": "In which year did the Soviet Union officially dissolve?",
+    "question_es": "¿En qué año se disolvió oficialmente la Unión Soviética?",
+    "options": [
+      "A) 1985",
+      "B) 1989",
+      "C) 1991",
+      "D) 1993"
+    ],
+    "options_es": [
+      "A) 1985",
+      "B) 1989",
+      "C) 1991",
+      "D) 1993"
+    ],
+    "answer": "C) 1991",
+    "answer_es": "C) 1991",
+    "correct_letter": "C"
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": 3,
+    "question_en": "What is 5! (5 factorial)?",
+    "question_es": "¿Cuánto es 5! (5 factorial)?",
+    "options": [
+      "A) 25",
+      "B) 120",
+      "C) 60",
+      "D) 720"
+    ],
+    "options_es": [
+      "A) 25",
+      "B) 120",
+      "C) 60",
+      "D) 720"
+    ],
+    "answer": "B) 120",
+    "answer_es": "B) 120",
+    "correct_letter": "B"
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": 3,
+    "question_en": "What is the next number in the Fibonacci sequence: 1, 1, 2, 3, 5, 8, ...?",
+    "question_es": "¿Cuál es el siguiente número de la sucesión de Fibonacci: 1, 1, 2, 3, 5, 8, ...?",
+    "options": [
+      "A) 11",
+      "B) 12",
+      "C) 13",
+      "D) 15"
+    ],
+    "options_es": [
+      "A) 11",
+      "B) 12",
+      "C) 13",
+      "D) 15"
+    ],
+    "answer": "C) 13",
+    "answer_es": "C) 13",
+    "correct_letter": "C"
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": 3,
+    "question_en": "What is the sum of all whole numbers from 1 to 10 (1 + 2 + ... + 10)?",
+    "question_es": "¿Cuál es la suma de todos los números enteros del 1 al 10 (1 + 2 + ... + 10)?",
+    "options": [
+      "A) 55",
+      "B) 45",
+      "C) 50",
+      "D) 60"
+    ],
+    "options_es": [
+      "A) 55",
+      "B) 45",
+      "C) 50",
+      "D) 60"
+    ],
+    "answer": "A) 55",
+    "answer_es": "A) 55",
+    "correct_letter": "A"
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": 3,
+    "question_en": "What is the area of a circle with a radius of 3 cm?",
+    "question_es": "¿Cuál es el área de un círculo con radio de 3 cm?",
+    "options": [
+      "A) 6π cm²",
+      "B) 3π cm²",
+      "C) 18π cm²",
+      "D) 9π cm²"
+    ],
+    "options_es": [
+      "A) 6π cm²",
+      "B) 3π cm²",
+      "C) 18π cm²",
+      "D) 9π cm²"
+    ],
+    "answer": "D) 9π cm²",
+    "answer_es": "D) 9π cm²",
+    "correct_letter": "D"
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": 2,
+    "question_en": "What is the cube root of 125?",
+    "question_es": "¿Cuál es la raíz cúbica de 125?",
+    "options": [
+      "A) 4",
+      "B) 5",
+      "C) 15",
+      "D) 25"
+    ],
+    "options_es": [
+      "A) 4",
+      "B) 5",
+      "C) 15",
+      "D) 25"
+    ],
+    "answer": "B) 5",
+    "answer_es": "B) 5",
+    "correct_letter": "B"
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": 3,
+    "question_en": "What is the least common multiple (LCM) of 4 and 6?",
+    "question_es": "¿Cuál es el mínimo común múltiplo (mcm) de 4 y 6?",
+    "options": [
+      "A) 12",
+      "B) 10",
+      "C) 24",
+      "D) 2"
+    ],
+    "options_es": [
+      "A) 12",
+      "B) 10",
+      "C) 24",
+      "D) 2"
+    ],
+    "answer": "A) 12",
+    "answer_es": "A) 12",
+    "correct_letter": "A"
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": 3,
+    "question_en": "What is the value of 10⁰ (10 to the power of 0)?",
+    "question_es": "¿Cuál es el valor de 10⁰ (10 elevado a la 0)?",
+    "options": [
+      "A) 0",
+      "B) 10",
+      "C) 1",
+      "D) It is undefined"
+    ],
+    "options_es": [
+      "A) 0",
+      "B) 10",
+      "C) 1",
+      "D) No está definido"
+    ],
+    "answer": "C) 1",
+    "answer_es": "C) 1",
+    "correct_letter": "C"
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": 3,
+    "question_en": "How many diagonals does a hexagon have?",
+    "question_es": "¿Cuántas diagonales tiene un hexágono?",
+    "options": [
+      "A) 9",
+      "B) 6",
+      "C) 12",
+      "D) 15"
+    ],
+    "options_es": [
+      "A) 9",
+      "B) 6",
+      "C) 12",
+      "D) 15"
+    ],
+    "answer": "A) 9",
+    "answer_es": "A) 9",
+    "correct_letter": "A"
+  },
+  {
+    "category": "Mathematics",
+    "difficulty": 3,
+    "question_en": "How many prime numbers are there between 1 and 20?",
+    "question_es": "¿Cuántos números primos hay entre 1 y 20?",
+    "options": [
+      "A) 6",
+      "B) 7",
+      "C) 9",
+      "D) 8"
+    ],
+    "options_es": [
+      "A) 6",
+      "B) 7",
+      "C) 9",
+      "D) 8"
+    ],
+    "answer": "D) 8",
+    "answer_es": "D) 8",
+    "correct_letter": "D"
+  },
+  {
+    "category": "Geography",
+    "difficulty": 3,
+    "question_en": "What is the capital city of Turkey?",
+    "question_es": "¿Cuál es la capital de Turquía?",
+    "options": [
+      "A) Istanbul",
+      "B) Ankara",
+      "C) Izmir",
+      "D) Bursa"
+    ],
+    "options_es": [
+      "A) Estambul",
+      "B) Ankara",
+      "C) Esmirna",
+      "D) Bursa"
+    ],
+    "answer": "B) Ankara",
+    "answer_es": "B) Ankara",
+    "correct_letter": "B"
+  },
+  {
+    "category": "Geography",
+    "difficulty": 3,
+    "question_en": "Which is the smallest country in the world by area?",
+    "question_es": "¿Cuál es el país más pequeño del mundo por superficie?",
+    "options": [
+      "A) Vatican City",
+      "B) Monaco",
+      "C) San Marino",
+      "D) Liechtenstein"
+    ],
+    "options_es": [
+      "A) Ciudad del Vaticano",
+      "B) Mónaco",
+      "C) San Marino",
+      "D) Liechtenstein"
+    ],
+    "answer": "A) Vatican City",
+    "answer_es": "A) Ciudad del Vaticano",
+    "correct_letter": "A"
+  },
+  {
+    "category": "Geography",
+    "difficulty": 3,
+    "question_en": "Which river flows through Baghdad, the capital of Iraq?",
+    "question_es": "¿Qué río atraviesa Bagdad, la capital de Irak?",
+    "options": [
+      "A) Euphrates River",
+      "B) Nile River",
+      "C) Tigris River",
+      "D) Jordan River"
+    ],
+    "options_es": [
+      "A) Río Éufrates",
+      "B) Río Nilo",
+      "C) Río Tigris",
+      "D) Río Jordán"
+    ],
+    "answer": "C) Tigris River",
+    "answer_es": "C) Río Tigris",
+    "correct_letter": "C"
+  },
+  {
+    "category": "Geography",
+    "difficulty": 3,
+    "question_en": "Which African country has the largest population?",
+    "question_es": "¿Qué país africano tiene la mayor población?",
+    "options": [
+      "A) Ethiopia",
+      "B) Egypt",
+      "C) South Africa",
+      "D) Nigeria"
+    ],
+    "options_es": [
+      "A) Etiopía",
+      "B) Egipto",
+      "C) Sudáfrica",
+      "D) Nigeria"
+    ],
+    "answer": "D) Nigeria",
+    "answer_es": "D) Nigeria",
+    "correct_letter": "D"
+  },
+  {
+    "category": "Geography",
+    "difficulty": 3,
+    "question_en": "Which strait separates Asia from North America?",
+    "question_es": "¿Qué estrecho separa Asia de América del Norte?",
+    "options": [
+      "A) Bering Strait",
+      "B) Strait of Gibraltar",
+      "C) Strait of Magellan",
+      "D) Strait of Hormuz"
+    ],
+    "options_es": [
+      "A) Estrecho de Bering",
+      "B) Estrecho de Gibraltar",
+      "C) Estrecho de Magallanes",
+      "D) Estrecho de Ormuz"
+    ],
+    "answer": "A) Bering Strait",
+    "answer_es": "A) Estrecho de Bering",
+    "correct_letter": "A"
+  },
+  {
+    "category": "Geography",
+    "difficulty": 3,
+    "question_en": "What is the deepest known point in the Earth's oceans?",
+    "question_es": "¿Cuál es el punto más profundo conocido de los océanos de la Tierra?",
+    "options": [
+      "A) Puerto Rico Trench",
+      "B) Challenger Deep (Mariana Trench)",
+      "C) Java Trench",
+      "D) Peru–Chile Trench"
+    ],
+    "options_es": [
+      "A) Fosa de Puerto Rico",
+      "B) Abismo Challenger (Fosa de las Marianas)",
+      "C) Fosa de Java",
+      "D) Fosa de Perú-Chile"
+    ],
+    "answer": "B) Challenger Deep (Mariana Trench)",
+    "answer_es": "B) Abismo Challenger (Fosa de las Marianas)",
+    "correct_letter": "B"
+  },
+  {
+    "category": "Geography",
+    "difficulty": 3,
+    "question_en": "What is the highest mountain in South America?",
+    "question_es": "¿Cuál es la montaña más alta de América del Sur?",
+    "options": [
+      "A) Chimborazo",
+      "B) Huascarán",
+      "C) Aconcagua",
+      "D) Pico Cristóbal Colón"
+    ],
+    "options_es": [
+      "A) Chimborazo",
+      "B) Huascarán",
+      "C) Aconcagua",
+      "D) Pico Cristóbal Colón"
+    ],
+    "answer": "C) Aconcagua",
+    "answer_es": "C) Aconcagua",
+    "correct_letter": "C"
+  },
+  {
+    "category": "Geography",
+    "difficulty": 3,
+    "question_en": "Which major river flows entirely within Colombia and empties into the Caribbean Sea near Barranquilla?",
+    "question_es": "¿Qué gran río fluye íntegramente por Colombia y desemboca en el mar Caribe cerca de Barranquilla?",
+    "options": [
+      "A) Cauca River",
+      "B) Putumayo River",
+      "C) Orinoco River",
+      "D) Magdalena River"
+    ],
+    "options_es": [
+      "A) Río Cauca",
+      "B) Río Putumayo",
+      "C) Río Orinoco",
+      "D) Río Magdalena"
+    ],
+    "answer": "D) Magdalena River",
+    "answer_es": "D) Río Magdalena",
+    "correct_letter": "D"
+  },
+  {
+    "category": "Geography",
+    "difficulty": 2,
+    "question_en": "What is the capital city of Brazil?",
+    "question_es": "¿Cuál es la capital de Brasil?",
+    "options": [
+      "A) Rio de Janeiro",
+      "B) São Paulo",
+      "C) Brasília",
+      "D) Salvador"
+    ],
+    "options_es": [
+      "A) Río de Janeiro",
+      "B) São Paulo",
+      "C) Brasilia",
+      "D) Salvador"
+    ],
+    "answer": "C) Brasília",
+    "answer_es": "C) Brasilia",
+    "correct_letter": "C"
+  },
+  {
+    "category": "Geography",
+    "difficulty": 2,
+    "question_en": "What is the capital city of New Zealand?",
+    "question_es": "¿Cuál es la capital de Nueva Zelanda?",
+    "options": [
+      "A) Wellington",
+      "B) Auckland",
+      "C) Christchurch",
+      "D) Hamilton"
+    ],
+    "options_es": [
+      "A) Wellington",
+      "B) Auckland",
+      "C) Christchurch",
+      "D) Hamilton"
+    ],
+    "answer": "A) Wellington",
+    "answer_es": "A) Wellington",
+    "correct_letter": "A"
   }
 ];
