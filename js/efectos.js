@@ -71,12 +71,13 @@ function setFx(type) {
   }
 }
 
-// Instant screamer: one flash, a lunge and a scream (see .screamer-* in style.css).
-async function triggerScreamer() {
+// Instant screamer: articulated category character lunges forward and grabs the player's shoulders.
+async function triggerScreamer(category) {
+  if (typeof playCharacterScreamer === "function") {
+    await playCharacterScreamer(category);
+    return;
+  }
   const overlay = $("screamerOverlay");
-  const custom = SCREAMER_IMAGES.length > 0;
-  overlay.classList.toggle("custom", custom);
-  if (custom) overlay.style.setProperty("--scream-img", `url("${pick(SCREAMER_IMAGES)}")`);
   overlay.hidden = false;
   playScream();
   await sleep(950);
@@ -95,6 +96,7 @@ async function showBannerScene(icon, title, text, fxType = "B") {
   setFx(fxType);
   card.className = `front-card t-${fxType} fx-${fxType}`;
 
+  $("frontIcon").classList.remove("limbo-bust");
   $("frontIcon").textContent = icon;
   $("frontTitle").textContent = title;
   $("frontText").innerHTML = words(text);

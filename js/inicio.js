@@ -1,7 +1,18 @@
 const IMAGE_ASSETS = [
   "assets/wall-brick.jpg", "assets/wall-eye.png", "assets/win-entity.png",
   "assets/eye-sclera.png", "assets/eye-pupil.png",
-  "assets/eye-eyelids.png", "assets/eye-blink.png"
+  "assets/eye-eyelids.png", "assets/eye-blink.png",
+  "assets/textures/tex-doll-skin.jpg",
+  "assets/textures/tex-horror-eye.jpg",
+  "assets/textures/tex-burlap.jpg",
+  "assets/textures/tex-dark-cloth.jpg",
+  "assets/textures/tex-referee-cloth.jpg",
+  "assets/textures/tex-watch-dial.jpg",
+  "assets/textures/tex-bronze-rust.jpg",
+  "assets/textures/tex-globe.jpg",
+  "assets/textures/slate.jpg",
+  "assets/textures/paper.jpg",
+  "assets/textures/wood.jpg"
 ];
 const preloadedImages = [];
 const imagesReady = Promise.all(IMAGE_ASSETS.concat(SCREAMER_IMAGES).map((src) => {

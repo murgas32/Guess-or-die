@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es" class="notranslate" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Guess or Die</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="piso.css">
+<link rel="stylesheet" href="rendimiento.css">
+<link rel="stylesheet" href="mesa.css">
+<link rel="stylesheet" href="personajes.css">
+</head>
+<body class="notranslate" translate="no">
+
+<main id="setup" class="screen menu-screen" hidden>
+  <div class="gow-layout">
+    <!-- Columna izquierda: Menú estilo God of War -->
+    <div class="gow-menu-container">
+      <div class="gow-header">
+        <h1 class="gow-game-title">Guess or Die</h1>
+        <p class="gow-subtitle" id="setupTag">Una sola respuesta incorrecta te devolverá al inicio.</p>
+        <div class="gow-divider" aria-hidden="true"></div>
+      </div>
+
+      <nav class="gow-nav" role="navigation" aria-label="Menú principal">
+        <button type="button" class="gow-menu-btn" id="menuTilePlay">
+          <span class="gow-btn-slash" aria-hidden="true"></span>
+          <span class="gow-btn-text" id="lblMenuPlay">Jugar</span>
+        </button>
+        <button type="button" class="gow-menu-btn" id="menuTilePlayers">
+          <span class="gow-btn-slash" aria-hidden="true"></span>
+          <span class="gow-btn-text" id="lblMenuPlayers">Jugadores</span>
+        </button>
+        <button type="button" class="gow-menu-btn" id="menuTileTimer">
+          <span class="gow-btn-slash" aria-hidden="true"></span>
+          <span class="gow-btn-text" id="lblMenuTimer">Tiempo</span>
+        </button>
+        <button type="button" class="gow-menu-btn" id="menuTileLang">
+          <span class="gow-btn-slash" aria-hidden="true"></span>
+          <span class="gow-btn-text" id="lblMenuLang">Idioma</span>
+        </button>
+        <button type="button" class="gow-menu-btn" id="menuTileRules">
+          <span class="gow-btn-slash" aria-hidden="true"></span>
+          <span class="gow-btn-text" id="lblMenuRules">Reglas</span>
+        </button>
+        <button type="button" class="gow-menu-btn" id="menuTileCredits">
+          <span class="gow-btn-slash" aria-hidden="true"></span>
+          <span class="gow-btn-text" id="lblMenuCredits">Créditos</span>
+        </button>
+      </nav>
+
+      <!-- Estado actual de configuración estilo GoW -->
+      <div class="gow-status-bar" id="menuStatusBar">
+        <span class="gow-status-pill" id="statusPlayers">2 Jugadores</span>
+        <span class="gow-status-sep" aria-hidden="true">•</span>
+        <span class="gow-status-pill" id="statusTimer">Vela: 20s</span>
+        <span class="gow-status-sep" aria-hidden="true">•</span>
+        <span class="gow-status-pill" id="statusLang">Español</span>
+      </div>
+    </div>
+
+    <!-- Columna derecha: Logo espiral -->
+    <div class="gow-logo-container">
+      <div class="gow-logo-stage">
+        <img src="assets/logo-spiral.jpg" alt="Guess or Die" class="gow-spiral-img">
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal oscuro para cada opción del menú -->
+  <div id="menuModal" class="menu-modal" hidden>
+    <div class="menu-modal-backdrop" id="modalBackdrop"></div>
+    <div class="menu-modal-card">
+      <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Cerrar">&times;</button>
+
+      <!-- Panel: JUGAR -->
+      <div id="panelPlay" class="modal-panel" hidden>
+        <h2 class="modal-title" id="playTitle">Entrar a la Oscuridad</h2>
+        <p class="modal-subtitle" id="playSetupTag">Una sola respuesta incorrecta te devolverá al inicio.</p>
+        <div id="playRosterSummary" class="roster-summary"></div>
+        <button type="button" id="startBtn" class="start-btn">Comenzar Partida</button>
+        <p class="note" id="setupNote">Todos juegan en esta computadora, por turnos.</p>
+        <p class="note warn" id="setupWarn"></p>
+      </div>
+
+      <!-- Panel: JUGADORES -->
+      <div id="panelPlayers" class="modal-panel" hidden>
+        <h2 class="modal-title" id="playersTitle">Configurar Jugadores</h2>
+        <div class="setup-group">
+          <span class="setup-label" id="playersLabel">¿Cuántos jugadores? / How many players?</span>
+          <div class="count" role="group" aria-labelledby="playersLabel">
+            <button type="button" class="count-btn" data-n="1">1</button>
+            <button type="button" class="count-btn active" data-n="2">2</button>
+            <button type="button" class="count-btn" data-n="3">3</button>
+            <button type="button" class="count-btn" data-n="4">4</button>
+          </div>
+        </div>
+        <div class="setup-group" id="namesGroup">
+          <span class="setup-label" id="namesLabel">Nombres de los jugadores:</span>
+          <div id="playerInputs" class="player-inputs"></div>
+        </div>
+        <button type="button" class="modal-action-btn" id="savePlayersBtn">Listo</button>
+      </div>
+
+      <!-- Panel: TIEMPO -->
+      <div id="panelTimer" class="modal-panel" hidden>
+        <h2 class="modal-title" id="timerTitle">Temporizador de Vela</h2>
+        <p class="modal-subtitle" id="timerSubtitle">Si la vela se apaga antes de responder, la oscuridad te consume.</p>
+        <div class="setup-group">
+          <span class="setup-label" id="timerLabel">Tiempo por pregunta / Question timer:</span>
+          <div class="pill-group" id="timerGroup" role="group">
+            <button type="button" class="pill" data-timer="15">15s</button>
+            <button type="button" class="pill active" data-timer="20">20s</button>
+            <button type="button" class="pill" data-timer="30">30s</button>
+            <button type="button" class="pill" data-timer="0" id="timerOffBtn">Sin límite</button>
+          </div>
+        </div>
+        <button type="button" class="modal-action-btn" id="saveTimerBtn">Listo</button>
+      </div>
+
+      <!-- Panel: IDIOMA -->
+      <div id="panelLang" class="modal-panel" hidden>
+        <h2 class="modal-title" id="langTitle">Idioma de Preguntas</h2>
+        <p class="modal-subtitle" id="langSubtitle">Configura el idioma principal de las preguntas y la interfaz.</p>
+        <div class="setup-group">
+          <span class="setup-label" id="langLabel">Idioma / Language:</span>
+          <div class="pill-group" id="langGroup" role="group">
+            <button type="button" class="pill active" data-lang="es">Español</button>
+            <button type="button" class="pill" data-lang="en">English</button>
+          </div>
+        </div>
+        <button type="button" class="modal-action-btn" id="saveLangBtn">Listo</button>
+      </div>
+
+      <!-- Panel: REGLAS -->
+      <div id="panelRules" class="modal-panel" hidden>
+        <h2 class="modal-title" id="rulesTitle">Reglas y Supervivencia</h2>
+        <div class="rules-scroll" id="rulesContent"></div>
+        <button type="button" class="modal-action-btn" id="closeRulesBtn">Entendido</button>
+      </div>
+
+      <!-- Panel: CRÉDITOS -->
+      <div id="panelCredits" class="modal-panel" hidden>
+        <h2 class="modal-title" id="creditsTitle">Créditos del Proyecto</h2>
+        <div class="credits-scroll" id="creditsContent"></div>
+        <button type="button" class="modal-action-btn" id="closeCreditsBtn">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<main id="game" class="screen" hidden>
+  <div id="room" aria-label="Living room">
+    <div id="roomBox">
+      <div class="p back" style="--w:4800px;--h:2220px;--y:160px;--z:-2600px"><div class="wall-eyes" aria-hidden="true">
+        <i class="wall-eye" style="--x:720px;--y:320px;--w:270px;--r:-9deg;--d:-1.2s;--dur:5.8s"></i>
+        <i class="wall-eye" style="--x:1080px;--y:210px;--w:195px;--r:6deg;--sx:-1;--d:-3.4s;--dur:4.9s"></i>
+        <i class="wall-eye" style="--x:1350px;--y:460px;--w:320px;--r:-4deg;--d:-0.6s;--dur:6.4s"></i>
+        <i class="wall-eye" style="--x:840px;--y:660px;--w:235px;--r:11deg;--sx:-1;--d:-4.1s;--dur:5.3s"></i>
+        <i class="wall-eye" style="--x:1160px;--y:820px;--w:175px;--r:-14deg;--d:-2.0s;--dur:4.4s"></i>
+        <i class="wall-eye" style="--x:640px;--y:1010px;--w:305px;--r:5deg;--d:-5.2s;--dur:6.9s"></i>
+        <i class="wall-eye" style="--x:1360px;--y:1090px;--w:250px;--r:-7deg;--sx:-1;--d:-1.7s;--dur:5.1s"></i>
+        <i class="wall-eye" style="--x:980px;--y:1260px;--w:340px;--r:3deg;--d:-3.9s;--dur:7.2s"></i>
+        <i class="wall-eye" style="--x:740px;--y:1520px;--w:210px;--r:-12deg;--sx:-1;--d:-0.9s;--dur:4.7s"></i>
+        <i class="wall-eye" style="--x:1290px;--y:1560px;--w:280px;--r:8deg;--d:-4.6s;--dur:6.1s"></i>
+        <i class="wall-eye" style="--x:1010px;--y:1820px;--w:225px;--r:-5deg;--sx:-1;--d:-2.7s;--dur:5.5s"></i>
+        <i class="wall-eye" style="--x:1640px;--y:145px;--w:220px;--r:7deg;--d:-1.4s;--dur:5.9s"></i>
+        <i class="wall-eye" style="--x:1960px;--y:175px;--w:170px;--r:-8deg;--sx:-1;--d:-3.8s;--dur:4.6s"></i>
+        <i class="wall-eye" style="--x:2260px;--y:120px;--w:245px;--r:4deg;--d:-0.4s;--dur:6.6s"></i>
+        <i class="wall-eye" style="--x:2590px;--y:165px;--w:205px;--r:-6deg;--sx:-1;--d:-4.9s;--dur:5.2s"></i>
+        <i class="wall-eye" style="--x:2880px;--y:125px;--w:180px;--r:10deg;--d:-2.3s;--dur:4.8s"></i>
+        <i class="wall-eye" style="--x:3160px;--y:155px;--w:235px;--r:-5deg;--sx:-1;--d:-3.1s;--dur:6.2s"></i>
+        <i class="wall-eye" style="--x:3470px;--y:340px;--w:295px;--r:6deg;--d:-1.8s;--dur:5.7s"></i>
+        <i class="wall-eye" style="--x:3850px;--y:215px;--w:210px;--r:-11deg;--sx:-1;--d:-4.4s;--dur:4.5s"></i>
+        <i class="wall-eye" style="--x:4120px;--y:490px;--w:275px;--r:8deg;--d:-0.8s;--dur:6.7s"></i>
+        <i class="wall-eye" style="--x:3620px;--y:690px;--w:185px;--r:-13deg;--sx:-1;--d:-2.9s;--dur:5.0s"></i>
+        <i class="wall-eye" style="--x:3960px;--y:860px;--w:335px;--r:4deg;--d:-5.5s;--dur:7.1s"></i>
+        <i class="wall-eye" style="--x:3440px;--y:1020px;--w:245px;--r:-6deg;--d:-1.1s;--dur:5.4s"></i>
+        <i class="wall-eye" style="--x:3770px;--y:1230px;--w:290px;--r:9deg;--sx:-1;--d:-3.6s;--dur:6.3s"></i>
+        <i class="wall-eye" style="--x:4140px;--y:1350px;--w:215px;--r:-8deg;--d:-2.4s;--dur:4.9s"></i>
+        <i class="wall-eye" style="--x:3510px;--y:1510px;--w:315px;--r:5deg;--sx:-1;--d:-4.8s;--dur:6.8s"></i>
+        <i class="wall-eye" style="--x:3930px;--y:1640px;--w:200px;--r:-10deg;--d:-0.3s;--dur:5.1s"></i>
+        <i class="wall-eye" style="--x:3680px;--y:1840px;--w:250px;--r:7deg;--sx:-1;--d:-3.2s;--dur:5.8s"></i>
+        <i class="wall-eye" style="--x:320px;--y:440px;--w:255px;--r:8deg;--d:-2.1s;--dur:6.0s"></i>
+        <i class="wall-eye" style="--x:385px;--y:860px;--w:245px;--r:-6deg;--sx:-1;--d:-4.7s;--dur:5.4s"></i>
+        <i class="wall-eye" style="--x:290px;--y:1460px;--w:220px;--r:11deg;--d:-1.5s;--dur:6.5s"></i>
+        <i class="wall-eye" style="--x:4460px;--y:380px;--w:265px;--r:-7deg;--sx:-1;--d:-3.3s;--dur:5.6s"></i>
+        <i class="wall-eye" style="--x:4380px;--y:1060px;--w:300px;--r:5deg;--d:-0.7s;--dur:6.8s"></i>
+        <i class="wall-eye" style="--x:4480px;--y:1560px;--w:235px;--r:-10deg;--sx:-1;--d:-2.8s;--dur:5.2s"></i>
+        <i class="wall-eye" style="--x:1860px;--y:1485px;--w:185px;--r:-5deg;--d:-1.9s;--dur:4.9s"></i>
+        <i class="wall-eye" style="--x:2230px;--y:1510px;--w:215px;--r:4deg;--sx:-1;--d:-4.2s;--dur:5.7s"></i>
+        <i class="wall-eye" style="--x:2610px;--y:1490px;--w:175px;--r:-8deg;--d:-0.5s;--dur:4.6s"></i>
+        <i class="wall-eye" style="--x:2960px;--y:1505px;--w:205px;--r:6deg;--sx:-1;--d:-3.5s;--dur:6.1s"></i>
+      </div><i class="window"><span class="win-sky"></span><span class="win-flare"></span><span class="win-shadow" aria-hidden="true"><img src="assets/win-entity.png" alt="" class="win-entity" /></span><span class="win-mullions"></span></i><span class="window-beam" aria-hidden="true"></span><i class="curtain a"></i><i class="curtain b"></i><i class="sofa"></i></div>
+      <div class="p side" style="--w:4600px;--h:2220px;--x:-2400px;--y:160px;--z:-300px;--r:rotateY(90deg)"><i class="books"></i></div>
+      <div class="p side" style="--w:4600px;--h:2220px;--x:2400px;--y:160px;--z:-300px;--r:rotateY(-90deg)"><i class="hearth"></i></div>
+      <div class="p floor" style="--w:4800px;--h:4600px;--y:1270px;--z:-300px;--r:rotateX(90deg)"></div>
+      <div class="p rug" style="--w:1800px;--h:1350px;--y:1268px;--z:240px;--r:rotateX(90deg)"></div>
+      <div class="p tabletop" style="--w:1260px;--h:1020px;--y:760px;--z:240px;--r:rotateX(90deg)"></div>
+      <div id="board" aria-label="Game board"></div>
+      <div class="p dicetray" style="--w:136px;--h:136px;--x:330px;--y:757px;--z:240px;--r:rotateX(90deg)"></div>
+      <div id="dieShadow"></div>
+      <div id="dice" aria-label="Die"><div class="cube" id="cube"></div></div>
+      <div class="p tablelight" style="--w:1360px;--h:1120px;--y:753px;--z:240px;--r:rotateX(90deg)"></div>
+      <div class="p adorno vela-izq" aria-hidden="true" style="--w:103px;--h:180px;--x:-478px;--y:672px;--z:5px"></div>
+      <div class="p adorno craneo" aria-hidden="true" style="--w:132px;--h:127px;--x:384px;--y:698.5px;--z:-5px"></div>
+      <div class="p adorno vela-der" aria-hidden="true" style="--w:89px;--h:185px;--x:486px;--y:669.5px;--z:10px"></div>
+      <div class="p cone" style="--w:1600px;--h:1020px;--y:278px;--z:240px"></div>
+      <div class="p cord" style="--w:5px;--h:645px;--y:-628px;--z:240px"></div>
+      <div class="p shade" style="--w:300px;--h:100px;--y:-255px;--z:240px"></div>
+      <div class="p bloom" style="--w:900px;--h:900px;--y:-225px;--z:244px"></div>
+    </div>
+    <i class="vignette"></i>
+  </div>
+  <button id="menuBtn" class="menu-btn">Menú principal</button>
+  <div id="hud">
+    <div id="hudTop">
+      <h2 class="title small">Guess or Die</h2>
+      <p id="msg" aria-live="polite"></p>
+    </div>
+    <ol id="order"></ol>
+    <ul id="log" aria-label="Game log"></ul>
+    <button id="rollBtn" disabled>Lanzar el dado</button>
+    <button id="soundBtn">Sonido: sí</button>
+    <button id="qualityBtn">Calidad: alta</button>
+  </div>
+  <section id="front" class="front notranslate" translate="no" hidden>
+    <div id="fxLayer" aria-hidden="true"></div>
+    <div class="front-card" id="frontCard">
+      <!-- Barra y temporizador de vela -->
+      <div id="frontTimerWrap" class="timer-wrap" hidden>
+        <div class="timer-candle">
+          <div class="timer-flame"></div>
+          <div class="timer-track"><div id="timerBar" class="timer-bar"></div></div>
+        </div>
+        <span id="timerText" class="timer-text">20s</span>
+      </div>
+      <div id="frontIcon" class="front-icon" aria-hidden="true"></div>
+      <h2 id="frontTitle"></h2>
+      <p id="frontText" aria-live="polite"></p>
+      <div id="frontBody"></div>
+      <button id="frontBtn">Continuar</button>
+    </div>
+  </section>
+</main>
+
+<div id="end" class="screen overlay" hidden>
+  <div id="eyeOverlay" class="eye-overlay" hidden>
+    <div class="win-ped-eye-box" id="winEyeBox">
+      <div class="ped-eye-stage win-eye-stage" id="winEyeStage">
+        <img src="assets/eye-sclera.png" alt="" class="gow-eye-sclera">
+        <img src="assets/eye-pupil.png" alt="" class="gow-eye-pupil win-pupil-center" id="winPupil">
+        <img src="assets/eye-eyelids.png" alt="" class="gow-eye-eyelids">
+        <img src="assets/eye-blink.png" alt="" class="gow-eye-blink win-eye-blink" id="winEyeBlink">
+        <div class="win-eye-lid win-eye-lid-top" id="winLidTop"></div>
+        <div class="win-eye-lid win-eye-lid-bottom" id="winLidBottom"></div>
+      </div>
+    </div>
+  </div>
+  <div id="endContent" class="end-content">
+    <h2 id="endTitle" class="title"></h2>
+    <p id="endText"></p>
+    <button id="again">Jugar de nuevo</button>
+  </div>
+</div>
+
+<div id="cover" class="screen overlay" hidden>
+  <p id="coverText">Preparando la sala&hellip;</p>
+</div>
+
+<!-- Screamer jumpscare overlay (articulated SVG characters mounted by js/personajes.js) -->
+<div id="screamerOverlay" class="screamer-overlay screaming" aria-hidden="true">
+  <div id="screamerStage" class="screamer-stage"></div>
+  <div class="screamer-vignette"></div>
+</div>
+
+<audio id="menuMusic" src="assets/sounds/song_menu.mp3" loop preload="auto"></audio>
+<audio id="qAudioSports" src="assets/sounds/question_sports.mp3" preload="auto"></audio>
+<audio id="qAudioGeography" src="assets/sounds/question_geography.mp3" preload="auto"></audio>
+<audio id="qAudioHistory" src="assets/sounds/question_history.mp3" preload="auto"></audio>
+<audio id="qAudioMath" src="assets/sounds/question_math.mp3" preload="auto"></audio>
+<audio id="audioBenefit" src="assets/sounds/benefit.mp3" preload="auto"></audio>
+<audio id="audioPunishment" src="assets/sounds/punishment.mp3" preload="auto"></audio>
+<audio id="audioWhisperQ" src="assets/sounds/whisper_question.mp3" preload="auto"></audio>
+<audio id="audioScreamer" src="assets/sounds/screamer.wav" preload="auto"></audio>
+<script src="questions.js"></script>
+<script src="js/nucleo.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/idiomas.js"></script>
+<script src="js/tablero.js"></script>
+<script src="js/preguntas.js"></script>
+<script src="js/personajes.js"></script>
+<script src="js/efectos.js"></script>
+<script src="js/turnos.js"></script>
+<script src="js/final.js"></script>
+<script src="js/inicio.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/camara.js"></script>
+<script src="js/rendimiento.js"></script>
+
+<script>
+window.addEventListener("load", async () => {
+  await loadCharacterTextures();
+  initCharacterRigs();
+  const stage = document.getElementById("screamerStage");
+  const actor = stage.querySelector('.screamer-actor[data-char="contador"]');
+  actor.hidden = false;
+  actor.classList.add("active");
+
+  const body = actor.querySelector(".sc-body");
+  const head = actor.querySelector(".sc-head-wrap");
+  const upperL = actor.querySelector(".sc-upper-l");
+  const foreL = actor.querySelector(".sc-forearm-l");
+  const handL = actor.querySelector(".sc-hand-l");
+  const upperR = actor.querySelector(".sc-upper-r");
+  const foreR = actor.querySelector(".sc-forearm-r");
+  const handR = actor.querySelector(".sc-hand-r");
+
+  stage.style.transform = 'translate3d(4px, -3px, 0) rotate(1.0deg)';
+  body.style.transform = 'translate3d(-2px, 68px, 180px) rotateZ(1.0deg)';
+  head.style.transform = 'translate3d(0, -2px, 42px) rotateX(-3deg) rotateY(4deg) rotateZ(-3deg) scale(1.05)';
+
+  upperL.style.transform = 'rotateZ(46deg) rotateX(34deg) translateZ(30px)';
+  upperR.style.transform = 'rotateZ(-46deg) rotateX(34deg) translateZ(30px)';
+  foreL.style.transform = 'rotateZ(-42deg) rotateX(18deg) translateZ(38px)';
+  foreR.style.transform = 'rotateZ(42deg) rotateX(18deg) translateZ(38px)';
+  handL.style.transform = 'translateZ(48px) rotateZ(-28deg) rotateX(-16deg) scale(1.32)';
+  handR.style.transform = 'translateZ(48px) rotateZ(28deg) rotateX(-16deg) scale(1.32)';
+});
+</script>
+</body>
+</html>
