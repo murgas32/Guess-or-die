@@ -9,7 +9,6 @@
 <link rel="stylesheet" href="piso.css">
 <link rel="stylesheet" href="rendimiento.css">
 <link rel="stylesheet" href="mesa.css">
-<link rel="stylesheet" href="personajes.css">
 </head>
 <body class="notranslate" translate="no">
 
@@ -269,10 +268,51 @@
   <p id="coverText">Preparando la sala&hellip;</p>
 </div>
 
-<!-- Screamer jumpscare overlay (articulated SVG characters mounted by js/personajes.js) -->
+<!-- Screamer jumpscare overlay -->
 <div id="screamerOverlay" class="screamer-overlay" hidden aria-hidden="true">
-  <div id="screamerStage" class="screamer-stage"></div>
-  <div class="screamer-vignette"></div>
+  <div class="screamer-jumpscare">
+    <div class="screamer-custom"></div>
+    <svg viewBox="0 0 800 800" class="screamer-face" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="scGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#400005" />
+          <stop offset="60%" stop-color="#150002" />
+          <stop offset="100%" stop-color="#000000" />
+        </radialGradient>
+        <filter id="horrorDistort">
+          <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" />
+        </filter>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#scGlow)" />
+      
+      <g filter="url(#horrorDistort)">
+        <path d="M 260,180 C 240,60 560,60 540,180 C 560,330 580,480 500,680 C 440,760 360,760 300,680 C 220,480 240,330 260,180 Z" fill="#d8cbba" />
+        <ellipse cx="330" cy="300" rx="70" ry="85" fill="#030001" />
+        <ellipse cx="470" cy="300" rx="70" ry="85" fill="#030001" />
+        <circle cx="330" cy="305" r="9" fill="#ff0011" />
+        <circle cx="470" cy="305" r="9" fill="#ff0011" />
+        <path d="M 310,360 Q 300,490 295,580 Q 315,590 320,580 Q 330,490 335,360 Z" fill="#800208" />
+        <path d="M 345,360 Q 350,470 355,540 Q 365,550 370,540 Q 365,470 360,360 Z" fill="#99030b" />
+        <path d="M 450,360 Q 445,480 440,550 Q 455,560 460,550 Q 465,480 470,360 Z" fill="#99030b" />
+        <path d="M 485,360 Q 495,500 500,590 Q 510,600 515,590 Q 505,500 500,360 Z" fill="#800208" />
+        <polygon points="400,375 375,445 425,445" fill="#0a0204" />
+        <path d="M 305,510 C 330,475 470,475 495,510 C 535,630 525,750 400,760 C 275,750 265,630 305,510 Z" fill="#030001" />
+        <polygon points="325,505 335,545 345,505" fill="#e8dfce" />
+        <polygon points="350,500 360,555 370,500" fill="#e8dfce" />
+        <polygon points="375,495 385,560 395,495" fill="#e8dfce" />
+        <polygon points="405,495 415,560 425,495" fill="#e8dfce" />
+        <polygon points="430,500 440,555 450,500" fill="#e8dfce" />
+        <polygon points="455,505 465,545 475,505" fill="#e8dfce" />
+        <polygon points="335,725 345,680 355,725" fill="#e8dfce" />
+        <polygon points="365,735 375,670 385,735" fill="#e8dfce" />
+        <polygon points="395,740 405,665 415,740" fill="#e8dfce" />
+        <polygon points="425,735 435,670 445,735" fill="#e8dfce" />
+        <polygon points="455,725 465,680 475,725" fill="#e8dfce" />
+      </g>
+    </svg>
+    <div class="screamer-vignette"></div>
+  </div>
 </div>
 
 <audio id="menuMusic" src="assets/sounds/song_menu.mp3" loop preload="auto"></audio>
@@ -290,7 +330,6 @@
 <script src="js/idiomas.js"></script>
 <script src="js/tablero.js"></script>
 <script src="js/preguntas.js"></script>
-<script src="js/personajes.js"></script>
 <script src="js/efectos.js"></script>
 <script src="js/turnos.js"></script>
 <script src="js/final.js"></script>

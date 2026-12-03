@@ -81,23 +81,13 @@
         front.hidden = true;
       }
 
-      if (typeof loadCharacterTextures === "function") await Promise.race([loadCharacterTextures(), sleep(1500)]);
-      if (typeof initCharacterRigs === "function") initCharacterRigs();
-      const actors = scare.querySelectorAll(".screamer-actor");
-      actors.forEach((el) => { el.hidden = false; });
       scare.hidden = false;
-      await sleep(450);
+      await sleep(500);
       scare.hidden = true;
-      actors.forEach((el) => { el.hidden = true; el.classList.remove("active"); });
       await esperarFluidez(2000);
     } finally {
       // Dejar todo como al empezar, incluso si algo fallara.
       scare.hidden = true;
-      scare.classList.remove("screaming");
-      scare.querySelectorAll(".screamer-actor").forEach((el) => {
-        el.hidden = true;
-        el.classList.remove("active");
-      });
       front.hidden = true;
       front.classList.remove("show", "fx-Q", "fx-B", "fx-P", "fx-limbo");
       game.classList.remove("to-front", ...ESCENAS);

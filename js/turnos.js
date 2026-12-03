@@ -76,19 +76,11 @@ async function askQuestion(p, isLimbo = false) {
   };
 
   if (isLimbo) {
-    if (typeof renderQuestionEnemy === "function") {
-      renderQuestionEnemy(q.category, true);
-    } else {
-      $("frontIcon").innerHTML = '<span class="limbo-icon">&#x2620;</span>';
-    }
+    $("frontIcon").innerHTML = '<span class="limbo-icon">&#x2620;</span>';
     $("frontTitle").innerHTML = `<span class="limbo-title">${I18N[gameLang].limboTitle}</span><span class="limbo-subtitle">${p.name} &mdash; ${I18N[gameLang].limboSubtitle}</span>`;
   } else {
     const catName = (CATEGORY_NAMES[gameLang] && CATEGORY_NAMES[gameLang][q.category]) || q.category;
-    if (typeof renderQuestionEnemy === "function") {
-      renderQuestionEnemy(q.category, false);
-    } else {
-      $("frontIcon").textContent = "?";
-    }
+    $("frontIcon").textContent = "?";
     $("frontTitle").textContent = `${p.name} \u2014 ${catName.toUpperCase()}`;
   }
 
@@ -187,7 +179,7 @@ async function askQuestion(p, isLimbo = false) {
           renderTokens(p.id);
           renderOrder(p.id);
 
-          await triggerScreamer(q.category);
+          await triggerScreamer();
           await close();
           resolveQuestion();
         } else {
@@ -218,7 +210,7 @@ async function askQuestion(p, isLimbo = false) {
           card.classList.add("hit");
           renderOrder(p.id);
 
-          await triggerScreamer(q.category);
+          await triggerScreamer();
           await close();
           resolveQuestion();
         }
@@ -262,7 +254,7 @@ async function askQuestion(p, isLimbo = false) {
         renderTokens(p.id);
         renderOrder(p.id);
 
-        await triggerScreamer(q.category);
+        await triggerScreamer();
         await close();
         resolveQuestion();
       } else {
@@ -292,7 +284,7 @@ async function askQuestion(p, isLimbo = false) {
         card.classList.add("hit");
         renderOrder(p.id);
 
-        await triggerScreamer(q.category);
+        await triggerScreamer();
         await close();
         resolveQuestion();
       }
