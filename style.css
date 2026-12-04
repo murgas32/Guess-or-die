@@ -849,17 +849,17 @@ button:focus-visible { outline: 2px solid var(--bone); outline-offset: 3px; }
   transition: transform 1s cubic-bezier(.15, .7, .2, 1);
 }
 
-/* ---- 3D Dice con 6 caras individuales (cara_I.webp a cara_VI.webp) ---- */
+/* ---- 3D Dice con 6 caras personalizadas ---- */
 .face {
   position: absolute;
   inset: 0;
-  border-radius: 12%;
-  border: 1px solid #2b2118;
+  border-radius: 0; /* esquinas rectas para que no se abran huecos en los bordes */
+  border: none; /* quitamos el borde que separa las caras */
   background-color: #161210;
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
-  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.78);
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.45); /* sombra interior más suave */
   backface-visibility: hidden;
   overflow: hidden;
 }
@@ -869,7 +869,7 @@ button:focus-visible { outline: 2px solid var(--bone); outline-offset: 3px; }
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: radial-gradient(circle at 50% 50%, transparent 56%, rgba(0, 0, 0, 0.45) 100%);
+  background: radial-gradient(circle at 50% 50%, transparent 65%, rgba(0, 0, 0, 0.22) 100%);
   pointer-events: none;
 }
 
@@ -897,6 +897,7 @@ button:focus-visible { outline: 2px solid var(--bone); outline-offset: 3px; }
   transform: rotateY(180deg) translateZ(calc(var(--d) / 2));
   background-image: url("assets/cara_VI.webp");
 }
+
 
 .pip {
   display: none;
